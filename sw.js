@@ -1,10 +1,10 @@
-// Service worker TOOLS CMD (versi GitHub Pages)
+// Service worker TOOLS CMD (versi Netlify)
 // - Halaman dashboard: SELALU dicek ke GitHub dulu (update langsung terlihat).
 //   Kalau file tidak berubah, GitHub cukup menjawab "sama" jadi tetap cepat.
 //   Kalau sedang offline / sinyal hilang, pakai salinan terakhir di HP.
 // - Library (Excel, PDF, grafik) dari CDN: disimpan sekali, tidak diunduh ulang.
 // - Data (Apps Script) TIDAK disimpan: selalu diambil langsung dari server.
-const CACHE = "toolscmd-v5";
+const CACHE = "toolscmd-v7";
 const CDN = ["cdnjs.cloudflare.com", "cdn.jsdelivr.net", "fonts.googleapis.com", "fonts.gstatic.com"];
 
 self.addEventListener("install", () => self.skipWaiting());
